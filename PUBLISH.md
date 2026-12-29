@@ -5,11 +5,23 @@ Local package lives at: `/Users/kiranbandi07/Projects/Kiranbandi02`
 ## 1. GitHub login (required once)
 
 ```bash
-gh auth refresh -h github.com -s workflow
+gh auth refresh -h github.com -s workflow -s user
 gh auth status
 ```
 
-Complete the device flow in the browser when prompted. **Workflow scope** is required to push `.github/workflows/snake.yml`.
+Complete the device flow in the browser when prompted.
+
+- **workflow** scope — push `.github/workflows/snake.yml`
+- **user** scope — update profile bio / website / location via API
+
+Then push the snake workflow (file is already in the local clone):
+
+```bash
+cd /Users/kiranbandi07/Projects/Kiranbandi02
+git add .github/workflows/snake.yml
+git commit -m "Add contribution snake workflow"
+git push
+```
 
 ## 2. Create repo and push profile README
 
