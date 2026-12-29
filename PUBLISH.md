@@ -5,11 +5,11 @@ Local package lives at: `/Users/kiranbandi07/Projects/Kiranbandi02`
 ## 1. GitHub login (required once)
 
 ```bash
-gh auth refresh -h github.com
+gh auth refresh -h github.com -s workflow
 gh auth status
 ```
 
-Complete the device flow in the browser when prompted.
+Complete the device flow in the browser when prompted. **Workflow scope** is required to push `.github/workflows/snake.yml`.
 
 ## 2. Create repo and push profile README
 
