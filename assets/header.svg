@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Kiran Bandi — full-stack developer shipping Pulse for macOS">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#05010f"/>
+    <stop offset="0.45" stop-color="#0b0221"/>
+    <stop offset="1" stop-color="#1a0b33"/>
+  </linearGradient>
+  <linearGradient id="pulseLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#05d9e8" stop-opacity="0"/>
+    <stop offset="0.35" stop-color="#05d9e8"/>
+    <stop offset="0.65" stop-color="#ff2a6d"/>
+    <stop offset="1" stop-color="#ff2a6d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ringCpu" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#05d9e8"/>
+    <stop offset="1" stop-color="#028a94"/>
+  </linearGradient>
+  <linearGradient id="ringMem" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffe66d"/>
+    <stop offset="1" stop-color="#ff9a3c"/>
+  </linearGradient>
+  <linearGradient id="ringNet" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff2a6d"/>
+    <stop offset="1" stop-color="#b80049"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#05d9e8" stroke-opacity="0.08"/>
+  </pattern>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#grid)"/>
+<rect x="0" y="0" width="1200" height="28" fill="#0b0221" fill-opacity="0.92"/>
+<text x="24" y="19" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#8b8bb5">Pulse</text>
+<text x="90" y="19" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#05d9e8">↓ 124.8 MB/s</text>
+<text x="230" y="19" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#ff2a6d">↑ 18.2 MB/s</text>
+<text x="1100" y="19" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#8b8bb5">macOS 14+ · read-only</text>
+
+<text x="72" y="148" font-family="Impact,'Arial Black',sans-serif" font-size="78" letter-spacing="4" fill="#05d9e8" opacity="0.35">KIRAN</text>
+<text x="72" y="228" font-family="Impact,'Arial Black',sans-serif" font-size="78" letter-spacing="4" fill="#ff2a6d" opacity="0.35">BANDI</text>
+<text x="70" y="146" font-family="Impact,'Arial Black',sans-serif" font-size="78" letter-spacing="4" fill="#fdf6ff" filter="url(#glow)">KIRAN</text>
+<text x="70" y="226" font-family="Impact,'Arial Black',sans-serif" font-size="78" letter-spacing="4" fill="#fdf6ff" filter="url(#glow)">BANDI</text>
+
+<g font-family="ui-monospace,Menlo,monospace" font-size="20">
+  <text x="72" y="272" fill="#05d9e8">I build products from database → interface.</text>
+  <text x="72" y="302" fill="#8b8bb5">Rails · React · Swift · Python · shipping </text>
+  <text x="72" y="328" fill="#ffe66d">Pulse v1.1.0</text>
+  <text x="220" y="328" fill="#8b8bb5"> for macOS</text>
+</g>
+
+<g transform="translate(760 56)">
+  <rect width="380" height="268" rx="14" fill="#12032a" stroke="#05d9e8" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="14" y="14" width="352" height="32" rx="8" fill="#1a0b33"/>
+  <circle cx="32" cy="30" r="6" fill="#ff5f57"/><circle cx="52" cy="30" r="6" fill="#febc2e"/><circle cx="72" cy="30" r="6" fill="#28c840"/>
+  <text x="190" y="35" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#8b8bb5">Pulse — Overview</text>
+  <text x="24" y="78" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#fdf6ff" font-weight="700">Everything looks healthy</text>
+  <text x="24" y="104" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" fill="#8b8bb5">CPU · memory · disk · network in plain English</text>
+  <g transform="translate(48 130)">
+    <circle cx="48" cy="48" r="40" fill="none" stroke="#1f1038" stroke-width="10"/>
+    <circle cx="48" cy="48" r="40" fill="none" stroke="url(#ringCpu)" stroke-width="10" stroke-linecap="round" stroke-dasharray="188 251" transform="rotate(-90 48 48)"/>
+    <text x="48" y="44" text-anchor="middle" font-size="16" fill="#05d9e8" font-family="ui-monospace,monospace">34%</text>
+    <text x="48" y="62" text-anchor="middle" font-size="11" fill="#8b8bb5" font-family="ui-monospace,monospace">CPU</text>
+  </g>
+  <g transform="translate(158 130)">
+    <circle cx="48" cy="48" r="40" fill="none" stroke="#1f1038" stroke-width="10"/>
+    <circle cx="48" cy="48" r="40" fill="none" stroke="url(#ringMem)" stroke-width="10" stroke-linecap="round" stroke-dasharray="220 251" transform="rotate(-90 48 48)"/>
+    <text x="48" y="44" text-anchor="middle" font-size="16" fill="#ffe66d" font-family="ui-monospace,monospace">62%</text>
+    <text x="48" y="62" text-anchor="middle" font-size="11" fill="#8b8bb5" font-family="ui-monospace,monospace">RAM</text>
+  </g>
+  <g transform="translate(268 130)">
+    <circle cx="48" cy="48" r="40" fill="none" stroke="#1f1038" stroke-width="10"/>
+    <circle cx="48" cy="48" r="40" fill="none" stroke="url(#ringNet)" stroke-width="10" stroke-linecap="round" stroke-dasharray="160 251" transform="rotate(-90 48 48)"/>
+    <text x="48" y="44" text-anchor="middle" font-size="16" fill="#ff2a6d" font-family="ui-monospace,monospace">↓↑</text>
+    <text x="48" y="62" text-anchor="middle" font-size="11" fill="#8b8bb5" font-family="ui-monospace,monospace">NET</text>
+  </g>
+  <path d="M24 235 L60 220 L96 228 L132 205 L168 215 L204 198 L240 210 L276 192 L312 200 L348 185" fill="none" stroke="url(#pulseLine)" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;24" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dasharray" values="4 8" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <text x="24" y="258" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#05d9e8">3-minute network chart · widgets · menu bar</text>
+</g>
+
+<path d="M0 344 Q200 320 400 336 T800 328 T1200 340 L1200 360 L0 360 Z" fill="#05d9e8" fill-opacity="0.08"/>
+<line x1="0" y1="344" x2="1200" y2="344" stroke="#05d9e8" stroke-opacity="0.35"/>
+</svg>
